@@ -2,7 +2,11 @@
 1. Make Seeds and migrations.
  - add some mock data.
     - table name : Items.
-    - column names: Id & item. 
+    - column names: 
+        -Id
+        - item. 
+        - amount.
+        - price. ( maybe integrate later with an API)
 
 1. create a Database function for: 
  - getting an item.
